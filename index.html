@@ -1,0 +1,1165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>顽主杯 2026-05-26 买入与观点分析</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --paper: #ffffff;
+      --ink: #17202a;
+      --muted: #657282;
+      --line: #dfe5ec;
+      --blue: #2367a6;
+      --teal: #087f7a;
+      --green: #21845a;
+      --orange: #b86918;
+      --red: #b63d3d;
+      --violet: #6f4fa3;
+      --chip: #eef3f8;
+      --shadow: 0 12px 34px rgba(24, 38, 55, .10);
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      letter-spacing: 0;
+    }
+
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .hero {
+      background: var(--paper);
+      color: var(--ink);
+      min-height: 420px;
+      display: grid;
+      align-items: end;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 8px;
+      background: linear-gradient(90deg, var(--blue), var(--teal), var(--orange));
+    }
+
+    .hero-inner {
+      position: relative;
+      width: min(1180px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 76px 0 56px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .eyebrow span {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #68c7a8;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 820px;
+      font-size: clamp(34px, 7vw, 78px);
+      line-height: 1.02;
+      font-weight: 780;
+      letter-spacing: 0;
+    }
+
+    .hero p {
+      max-width: 760px;
+      color: #3c4b5a;
+      font-size: 18px;
+      margin: 22px 0 0;
+    }
+
+    .sourcebar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 26px;
+    }
+
+    .sourcebar a,
+    .sourcebar span {
+      display: inline-flex;
+      min-height: 34px;
+      align-items: center;
+      padding: 6px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: #2f4050;
+      background: #f4f7fa;
+      font-size: 13px;
+    }
+
+    main {
+      width: min(1180px, calc(100% - 36px));
+      margin: 28px auto 70px;
+    }
+
+    section { margin-top: 34px; }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      align-items: end;
+      margin-bottom: 14px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 25px;
+      line-height: 1.22;
+      letter-spacing: 0;
+    }
+
+    .section-note {
+      margin: 4px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 14px;
+    }
+
+    .panel {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px;
+    }
+
+    .kpi { grid-column: span 3; }
+    .wide { grid-column: span 8; }
+    .side { grid-column: span 4; }
+    .half { grid-column: span 6; }
+    .third { grid-column: span 4; }
+    .full { grid-column: 1 / -1; }
+
+    .kpi .label {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+
+    .kpi .value {
+      font-size: 30px;
+      font-weight: 760;
+      line-height: 1.1;
+    }
+
+    .kpi .sub {
+      margin-top: 6px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .down { color: var(--red); }
+    .up { color: var(--green); }
+    .watch { color: var(--orange); }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 4px 10px;
+      background: var(--chip);
+      border: 1px solid #dbe5ef;
+      border-radius: 999px;
+      color: #2f4050;
+      font-size: 13px;
+      white-space: nowrap;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+      padding: 12px 10px;
+    }
+
+    th {
+      color: #536170;
+      font-size: 12px;
+      font-weight: 700;
+      background: #f3f6f9;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    .rank {
+      width: 30px;
+      height: 30px;
+      display: inline-grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #e9f0f7;
+      color: #21394e;
+      font-weight: 700;
+    }
+
+    .stock {
+      font-weight: 760;
+      color: #101923;
+    }
+
+    .small {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .theme-card h3,
+    .thought h3,
+    .player-card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      line-height: 1.28;
+    }
+
+    .theme-card p,
+    .thought p,
+    .player-card p {
+      margin: 0;
+      color: #354352;
+      font-size: 14px;
+    }
+
+    .theme-card {
+      border-top: 4px solid var(--blue);
+    }
+
+    .theme-card.teal { border-top-color: var(--teal); }
+    .theme-card.orange { border-top-color: var(--orange); }
+    .theme-card.green { border-top-color: var(--green); }
+
+    .player-card {
+      display: grid;
+      gap: 12px;
+      min-height: 100%;
+    }
+
+    .player-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: start;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: #f1f6f2;
+      color: #216242;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .badge.warn {
+      background: #fff4e6;
+      color: #8a4d0b;
+    }
+
+    .badge.loss {
+      background: #fdeeee;
+      color: #9b2e2e;
+    }
+
+    .moves {
+      display: grid;
+      gap: 6px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      color: #354352;
+      font-size: 14px;
+    }
+
+    .moves li {
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .moves li::before {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--blue);
+      position: absolute;
+      left: 0;
+      top: .75em;
+    }
+
+    .matrix {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .matrix .box {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 14px;
+      background: #fbfcfd;
+    }
+
+    .box strong {
+      display: block;
+      font-size: 20px;
+      margin-bottom: 5px;
+    }
+
+    .box p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .image-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    figure {
+      margin: 0;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    figure img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: top;
+      background: #eef2f5;
+    }
+
+    figcaption {
+      padding: 10px 12px;
+      color: #43505d;
+      font-size: 13px;
+      border-top: 1px solid var(--line);
+    }
+
+    .thinking {
+      display: grid;
+      gap: 14px;
+      counter-reset: thought;
+    }
+
+    .thought {
+      position: relative;
+      padding-left: 58px;
+    }
+
+    .thought::before {
+      counter-increment: thought;
+      content: counter(thought);
+      position: absolute;
+      left: 20px;
+      top: 20px;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      background: var(--teal);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .split-note {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .callout {
+      background: #fffaf2;
+      border: 1px solid #f0d8b4;
+      color: #49331d;
+    }
+
+    .risk {
+      background: #fff5f5;
+      border-color: #f0c3c3;
+      color: #4e2525;
+    }
+
+    .footer {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 34px;
+      padding: 18px 0 0;
+      border-top: 1px solid var(--line);
+    }
+
+    @media (max-width: 920px) {
+      .kpi, .wide, .side, .half, .third { grid-column: 1 / -1; }
+      .matrix, .image-row, .split-note { grid-template-columns: 1fr; }
+      .hero { min-height: 420px; }
+      .section-head { display: block; }
+      th, td { padding: 10px 8px; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .hero { min-height: auto; color: #111; background: #fff; }
+      .hero::before { display: none; }
+      .hero-inner { padding: 22px 0; }
+      .hero p, .eyebrow, .sourcebar a, .sourcebar span { color: #333; }
+      .panel, figure { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow"><span></span>顽主杯实盘大赛 · 文章发布时间 2026-05-26 17:12</div>
+      <h1>大家主要买了啥，观点到底偏向哪里</h1>
+      <p>基于《韬-逃-讨-套（多么痛的领悟）》正文和图片 OCR 整理。这里把原文里分散在热榜、排名、选手截图里的信息，拆成“资金偏好、持仓变化、交易动作、情绪判断、我的思考”五层。</p>
+      <div class="sourcebar">
+        <a href="https://mp.weixin.qq.com/s/GJU8XmznQRO-BVhKg6rRqw" target="_blank" rel="noreferrer">原文链接</a>
+        <span>样本：2026-05-26 盘后作业数据</span>
+        <span>口径：文章截图 OCR + 人工归类</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="section-head">
+        <div>
+          <h2>一句话结论</h2>
+          <p class="section-note">这不是“大家都在买”，而是少数强主线被反复拥挤交易。</p>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="panel kpi">
+          <div class="label">全体选手当日人均收益</div>
+          <div class="value down">-1.21%</div>
+          <div class="sub">指数拉红下，参赛账户整体仍亏。</div>
+        </div>
+        <div class="panel kpi">
+          <div class="label">当日市场打分</div>
+          <div class="value watch">3.7 分</div>
+          <div class="sub">弱于上一交易日 5.5 分。</div>
+        </div>
+        <div class="panel kpi">
+          <div class="label">人均仓位</div>
+          <div class="value">82.11%</div>
+          <div class="sub">仍不低，但已经回落。</div>
+        </div>
+        <div class="panel kpi">
+          <div class="label">热榜第一</div>
+          <div class="value">华天科技</div>
+          <div class="sub">61 人持仓，昨日仅 10 人。</div>
+        </div>
+        <div class="panel wide">
+          <h2>主线排序</h2>
+          <p>买入最集中的方向是半导体链，尤其是先进封装、封测、EDA、材料、设备。第二层是 PCB、光模块和 AI 硬件，第三层是电力、储能、机器人和北交次新。资金不是在扩散做普涨，而是在围绕“大成交、强趋势、辨识度”反复切换。</p>
+          <div class="chips">
+            <span class="chip">先进封装</span>
+            <span class="chip">封装测试</span>
+            <span class="chip">EDA</span>
+            <span class="chip">PCB</span>
+            <span class="chip">光模块</span>
+            <span class="chip">AI 硬件</span>
+            <span class="chip">电力</span>
+            <span class="chip">储能</span>
+            <span class="chip">机器人</span>
+            <span class="chip">北交次新</span>
+          </div>
+        </div>
+        <div class="panel side callout">
+          <h2>我的判断</h2>
+          <p>这篇更像一张“拥挤度地图”。它告诉我们强资金在哪里抱团，但也同时告诉我们，强主线内部已经很卷：华天、长电、信维、达实、京能这类票当天都有冲高回落、炸板、回调的痕迹。看多主线和追高个股不是一回事。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <h2>热榜前排：大家具体买了什么</h2>
+          <p class="section-note">按文章“短线人气金榜”截图整理，持仓人数和金额为 OCR 读数，少量单位保持原图口径。</p>
+        </div>
+      </div>
+      <div class="panel full" style="overflow:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>排名</th>
+              <th>股票</th>
+              <th>金额</th>
+              <th>持仓人数</th>
+              <th>昨日人数</th>
+              <th>归类</th>
+              <th>当天状态</th>
+              <th>我怎么看</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="rank">1</span></td>
+              <td><span class="stock">华天科技</span><br><span class="small">002185</span></td>
+              <td>2668.87W</td>
+              <td>61</td>
+              <td>10</td>
+              <td>先进封装、封测</td>
+              <td>二连板，T 字，盘中炸板回封，成交约 112 亿。</td>
+              <td>典型情绪锚。人数从 10 到 61，说明资金快速拥挤。</td>
+            </tr>
+            <tr>
+              <td><span class="rank">2</span></td>
+              <td><span class="stock">长电科技</span><br><span class="small">600584</span></td>
+              <td>2430.46W</td>
+              <td>51</td>
+              <td>42</td>
+              <td>封装测试</td>
+              <td>尾盘二连板，再创历史新高，成交约 287 亿。</td>
+              <td>更偏容量趋势龙头，承接强，但成交巨大意味着分歧也大。</td>
+            </tr>
+            <tr>
+              <td><span class="rank">3</span></td>
+              <td><span class="stock">信维通信</span><br><span class="small">300136</span></td>
+              <td>1440.88W</td>
+              <td>33</td>
+              <td>37</td>
+              <td>商业航天、MLCC</td>
+              <td>低开回调，收跌约 7%，成交约 110 亿。</td>
+              <td>仍有人气，但不是所有强趋势都能当天赚钱。</td>
+            </tr>
+            <tr>
+              <td><span class="rank">4</span></td>
+              <td><span class="stock">京能电力</span><br><span class="small">600578</span></td>
+              <td>524.95W</td>
+              <td>33</td>
+              <td>36</td>
+              <td>电力</td>
+              <td>冲高回落，收涨约 1%，再创历史新高。</td>
+              <td>电力是非半导体方向里的强补充，但日内兑现明显。</td>
+            </tr>
+            <tr>
+              <td><span class="rank">5</span></td>
+              <td><span class="stock">华大九天</span><br><span class="small">301269</span></td>
+              <td>657.45W</td>
+              <td>32</td>
+              <td>23</td>
+              <td>EDA 软件</td>
+              <td>前一日 20cm 炸板，今日震荡冲高，收涨约 7.9%。</td>
+              <td>半导体链从封测扩散到软件工具，说明主线有纵深。</td>
+            </tr>
+            <tr>
+              <td><span class="rank">6</span></td>
+              <td><span class="stock">利通电子</span><br><span class="small">603629</span></td>
+              <td>1233.51W</td>
+              <td>31</td>
+              <td>43</td>
+              <td>算力、液冷</td>
+              <td>低开高走，收涨约 4.9%。</td>
+              <td>人数下降但金额仍高，像是高手之间的换手和筛选。</td>
+            </tr>
+            <tr>
+              <td><span class="rank">7</span></td>
+              <td><span class="stock">大唐发电</span><br><span class="small">601991</span></td>
+              <td>235.11W</td>
+              <td>31</td>
+              <td>29</td>
+              <td>电力</td>
+              <td>冲高回落，收跌约 3%，成交约 59 亿。</td>
+              <td>电力方向有人气，但分歧比京能更重。</td>
+            </tr>
+            <tr>
+              <td><span class="rank">8</span></td>
+              <td><span class="stock">达实智能</span><br><span class="small">002421</span></td>
+              <td>263.94W</td>
+              <td>30</td>
+              <td>71</td>
+              <td>AIoT、机器人、液冷</td>
+              <td>冲高跳水，收跌约 3%。</td>
+              <td>人数从 71 到 30，是拥挤交易退潮的典型信号。</td>
+            </tr>
+            <tr>
+              <td><span class="rank">9</span></td>
+              <td><span class="stock">首开股份</span><br><span class="small">600376</span></td>
+              <td>72.03W</td>
+              <td>27</td>
+              <td>2</td>
+              <td>宇树机器人概念</td>
+              <td>二连板炸板回落，收涨约 5%。</td>
+              <td>低基数突增，情绪弹性强，但稳定性弱。</td>
+            </tr>
+            <tr>
+              <td><span class="rank">10</span></td>
+              <td><span class="stock">东山精密</span><br><span class="small">002384</span></td>
+              <td>548.59W</td>
+              <td>27</td>
+              <td>28</td>
+              <td>光模块、PCB</td>
+              <td>高位横盘后低开震荡，收跌约 2%，成交约 149 亿。</td>
+              <td>属于 AI 硬件容量核心，强但不轻松。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <h2>按主线拆解：买入背后的共识</h2>
+          <p class="section-note">这里是归纳，不是原文逐句复述。</p>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="panel theme-card third">
+          <h3>1. 半导体是绝对核心</h3>
+          <p>华天科技、长电科技、华大九天、盛合晶微、兆易创新、中芯国际、燕东微、精测电子、中船特气、甬矽电子反复出现。我的理解是资金在押“国产替代 + 先进封装 + 大容量趋势”三件事叠加。</p>
+        </div>
+        <div class="panel theme-card teal third">
+          <h3>2. AI 硬件承接第二梯队</h3>
+          <p>胜宏科技、博敏电子、东山精密、沪电股份、生益电子、中际旭创、新易盛、华工科技和信维通信，是 AI 服务器、PCB、光模块、连接器方向的承接池。</p>
+        </div>
+        <div class="panel theme-card orange third">
+          <h3>3. 电力是资金外溢方向</h3>
+          <p>京能电力、大唐发电、华电能源、阳光电源、明阳智能出现在多张截图里。它们不是文章里最强主线，但在半导体分歧时提供了另一个容量方向。</p>
+        </div>
+        <div class="panel theme-card green third">
+          <h3>4. 北交和次新负责弹性</h3>
+          <p>鸿仕达、天马新材、肯特股份、呈和科技等更偏弹性和短线效率。选手用它们做收益进攻，但波动也更剧烈，不适合只看收益榜倒推。</p>
+        </div>
+        <div class="panel third">
+          <h3>5. 机器人概念没有消失</h3>
+          <p>达实智能、首开股份、上纬新材、雷赛智能、中马传动等仍被交易，但从达实人数骤降看，机器人链条的节奏比半导体更不稳定。</p>
+        </div>
+        <div class="panel third">
+          <h3>6. 空仓也很多</h3>
+          <p>完整排名里频繁出现空仓。这个细节很重要：高手重仓抱团和大量选手观望，是同一天同时存在的。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <h2>各组前三在怎么操作</h2>
+          <p class="section-note">这个部分更能看出“观点”而不是只看热榜。</p>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="panel player-card third">
+          <div class="player-top">
+            <h3>千万组：鑫森十安</h3>
+            <span class="badge loss">当日 -5.87%</span>
+          </div>
+          <ul class="moves">
+            <li>重仓凯格精机未动，回吐但继续格局。</li>
+            <li>精测电子低开回调后减仓落袋。</li>
+            <li>泰晶科技回调中继续低吸加仓。</li>
+            <li>尾盘小仓位追恒铭达。</li>
+          </ul>
+          <p>思路偏“强趋势留守 + 盈利票做减仓 + 回调核心继续加”。</p>
+        </div>
+        <div class="panel player-card third">
+          <div class="player-top">
+            <h3>千万组：浩天大神</h3>
+            <span class="badge">当日 +2.10%</span>
+          </div>
+          <ul class="moves">
+            <li>罗博特科继续锁仓，仍是核心盈利来源。</li>
+            <li>上纬新材冲高大幅减仓落袋。</li>
+            <li>追涨兆易创新，小仓拿万通发展、中石科技。</li>
+          </ul>
+          <p>思路偏“主仓趋势不动，弹性票冲高兑现，再切新核心”。</p>
+        </div>
+        <div class="panel player-card third">
+          <div class="player-top">
+            <h3>千万组：神秘悟饭</h3>
+            <span class="badge loss">当日 -0.45%</span>
+          </div>
+          <ul class="moves">
+            <li>早盘清仓燕东微，错过下午拉升。</li>
+            <li>追涨加到阳光电源，收盘满仓融资。</li>
+          </ul>
+          <p>这里能看出“方向对也可能节奏错”。电力储能方向强，但换仓时点决定体验。</p>
+        </div>
+
+        <div class="panel player-card third">
+          <div class="player-top">
+            <h3>百万组：周涨涨大王</h3>
+            <span class="badge">当日 +13.69%</span>
+          </div>
+          <ul class="moves">
+            <li>博敏电子高抛落袋。</li>
+            <li>联瑞新材减仓做 T 留守。</li>
+            <li>止损雷赛智能、兴福电子。</li>
+            <li>重仓追中船特气，另买莲花控股、民爆光电。</li>
+          </ul>
+          <p>进攻很明确：PCB 兑现后转入半导体材料和趋势牛股。</p>
+        </div>
+        <div class="panel player-card third">
+          <div class="player-top">
+            <h3>百万组：超级题材</h3>
+            <span class="badge loss">当日 -15.16%</span>
+          </div>
+          <ul class="moves">
+            <li>合百集团低开奔跌停，近跌停割肉。</li>
+            <li>换仓满仓融资兆易创新。</li>
+            <li>尾盘小仓位拿长电科技、中际旭创。</li>
+          </ul>
+          <p>这是最典型的反面样本：高辨识度不等于低风险，满仓融资会放大节奏错误。</p>
+        </div>
+        <div class="panel player-card third">
+          <div class="player-top">
+            <h3>百万组：洪易</h3>
+            <span class="badge loss">当日 -1.07%</span>
+          </div>
+          <ul class="moves">
+            <li>张江高科、珂玛科技、伟创电气基本锁仓。</li>
+            <li>低吸胜宏科技，对冲其他持仓回撤。</li>
+          </ul>
+          <p>这类操作不是追最热，而是在自己的持仓体系里用强容量票做平衡。</p>
+        </div>
+
+        <div class="panel player-card third">
+          <div class="player-top">
+            <h3>十万组：鑫仔两万五</h3>
+            <span class="badge">当日 +0.95%</span>
+          </div>
+          <ul class="moves">
+            <li>早盘止盈兆易创新。</li>
+            <li>割肉金利华电。</li>
+            <li>重仓半路盛合晶微，小赚收盘。</li>
+          </ul>
+          <p>核心还是半导体，但换仓非常快，更多是短线执行。</p>
+        </div>
+        <div class="panel player-card third">
+          <div class="player-top">
+            <h3>十万组：爱点火的潘</h3>
+            <span class="badge">当日 +2.58%</span>
+          </div>
+          <ul class="moves">
+            <li>一键清仓，卖飞红板科技。</li>
+            <li>半路追沃特股份、肯特股份，两个都涨停属性强。</li>
+          </ul>
+          <p>风格很短线，重点是“首板/强弹性”，不是慢趋势。</p>
+        </div>
+        <div class="panel player-card third">
+          <div class="player-top">
+            <h3>十万组：木木</h3>
+            <span class="badge">当日 +15.24%</span>
+          </div>
+          <ul class="moves">
+            <li>满仓梭哈北交先进封装次新鸿仕达。</li>
+            <li>呈和科技大涨，小仓日联科技回调。</li>
+          </ul>
+          <p>这是弹性账户打法，收益来自“主题 + 次新 + 北交 + 高波动”。</p>
+        </div>
+
+        <div class="panel player-card third">
+          <div class="player-top">
+            <h3>菜鸟组：发根</h3>
+            <span class="badge">当日 +3.82%</span>
+          </div>
+          <ul class="moves">
+            <li>高抛奥康国际。</li>
+            <li>换仓接近梭哈艾华集团。</li>
+          </ul>
+          <p>偏小账户集中持仓，胜负靠单票选择。</p>
+        </div>
+        <div class="panel player-card third">
+          <div class="player-top">
+            <h3>菜鸟组：T先生</h3>
+            <span class="badge">当日 +8.50%</span>
+          </div>
+          <ul class="moves">
+            <li>20cm 大肉板砸肯特股份。</li>
+            <li>止损冠中生态。</li>
+            <li>梭哈追华大九天。</li>
+          </ul>
+          <p>从弹性票切到半导体主线，属于“赚钱后继续押最强叙事”。</p>
+        </div>
+        <div class="panel player-card third">
+          <div class="player-top">
+            <h3>菜鸟组：过河卒</h3>
+            <span class="badge loss">当日 -0.82%</span>
+          </div>
+          <ul class="moves">
+            <li>高抛索辰科技。</li>
+            <li>低吸梭哈天马新材。</li>
+          </ul>
+          <p>北交方向继续有人做，但这里已经不是无脑追高，而是低吸换股。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <h2>观点分布：韬、逃、掏、套</h2>
+          <p class="section-note">标题里的四个字，其实可以理解成四类交易状态。</p>
+        </div>
+      </div>
+      <div class="panel full">
+        <div class="matrix">
+          <div class="box">
+            <strong>韬</strong>
+            <p>格局核心趋势，不轻易卖。代表动作：锁罗博特科、锁凯格精机、留守联瑞新材。</p>
+          </div>
+          <div class="box">
+            <strong>逃</strong>
+            <p>低开、炸板、冲高回落后离场。代表动作：割合百集团、止损雷赛智能、清仓燕东微。</p>
+          </div>
+          <div class="box">
+            <strong>掏</strong>
+            <p>在强主线分歧里低吸或换入。代表动作：低吸胜宏科技、加泰晶科技、低吸天马新材。</p>
+          </div>
+          <div class="box">
+            <strong>套</strong>
+            <p>追高后被回落套住。代表状态：信维通信、达实智能、大唐发电等强人气票当天也有人吃面。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <h2>千万组与百万组持仓变化</h2>
+          <p class="section-note">口径：前三名来自文章文字说明和账户截图，前十统计来自排名页“昨日/今日”持仓栏中可清晰识别的样本。</p>
+        </div>
+      </div>
+
+      <div class="grid">
+        <div class="panel kpi">
+          <div class="label">千万组前三：昨日持仓数</div>
+          <div class="value">8 只</div>
+          <div class="sub">鑫森 4、浩天 2、悟饭 2。</div>
+        </div>
+        <div class="panel kpi">
+          <div class="label">千万组前三：今日持仓数</div>
+          <div class="value">约 11 只</div>
+          <div class="sub">留仓 7 只，新增约 4 只。</div>
+        </div>
+        <div class="panel kpi">
+          <div class="label">百万组前三：核心变化</div>
+          <div class="value">兑现 + 切换</div>
+          <div class="sub">PCB 兑现，半导体材料/封测/AI硬件接力。</div>
+        </div>
+        <div class="panel kpi">
+          <div class="label">百万组前十：今日高频方向</div>
+          <div class="value">半导体链</div>
+          <div class="sub">中船特气、长电、盛合、胜宏、生益等。</div>
+        </div>
+
+        <div class="panel half" style="overflow:auto;">
+          <h3>千万组前三：逐账户变化</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>选手</th>
+                <th>昨日主要持仓</th>
+                <th>今日主要持仓</th>
+                <th>变化动作</th>
+                <th>解析</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="stock">鑫森十安</span><br><span class="small">当日 -5.87%</span></td>
+                <td>凯格精机、精测电子、日联科技、泰晶科技。</td>
+                <td>凯格精机、日联科技、泰晶科技、精测电子、恒铭达。</td>
+                <td>四只核心全部留仓；精测明显减仓；泰晶回调中加仓；新增恒铭达。</td>
+                <td>不是换主题，而是在 PCB/设备/晶振链里做仓位微调。亏损日仍不大幅撤退，说明他更看重趋势连续性。</td>
+              </tr>
+              <tr>
+                <td><span class="stock">浩天大神</span><br><span class="small">当日 +2.10%</span></td>
+                <td>罗博特科、上纬新材。</td>
+                <td>罗博特科、上纬新材、兆易创新、万通发展、中石科技。</td>
+                <td>罗博特科锁仓；上纬新材冲高减仓；新增兆易创新、万通发展、中石科技。</td>
+                <td>主仓继续靠老趋势票赚钱，弹性票高抛后切入芯片和小仓试错。这个组合体现的是“利润垫 + 新主线试仓”。</td>
+              </tr>
+              <tr>
+                <td><span class="stock">神秘悟饭</span><br><span class="small">当日 -0.45%</span></td>
+                <td>阳光电源、燕东微。</td>
+                <td>阳光电源为绝对主仓。</td>
+                <td>早盘清掉燕东微，追涨加仓阳光电源，收盘满仓融资。</td>
+                <td>从半导体切到储能/电源趋势核心，但节奏不完美：燕东微后续冲高，说明“换到强票”也可能输给卖点。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel half" style="overflow:auto;">
+          <h3>百万组前三：逐账户变化</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>选手</th>
+                <th>昨日主要持仓</th>
+                <th>今日主要持仓</th>
+                <th>变化动作</th>
+                <th>解析</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="stock">周涨涨大王</span><br><span class="small">当日 +13.69%</span></td>
+                <td>博敏电子、联瑞新材、雷赛智能、兴福电子。</td>
+                <td>中船特气、联瑞新材、莲花控股、民爆光电等。</td>
+                <td>高抛博敏；联瑞减仓做 T 留守；止损雷赛、兴福；重仓追中船特气。</td>
+                <td>从 PCB 高弹性盈利票兑现，切到半导体材料和趋势牛股。这里的重点不是恋战，而是“赚钱票也卖”。</td>
+              </tr>
+              <tr>
+                <td><span class="stock">超级题材</span><br><span class="small">当日 -15.16%</span></td>
+                <td>合百集团为主，另有兆易创新小仓。</td>
+                <td>兆易创新为主，另有长电科技、中际旭创。</td>
+                <td>合百集团低开大跌后近跌停割肉；转向芯片和 AI 硬件容量票。</td>
+                <td>这是“亏损后主动切主线”的样本。动作坚决，但融资满仓使单日回撤非常大。</td>
+              </tr>
+              <tr>
+                <td><span class="stock">洪易</span><br><span class="small">当日 -1.07%</span></td>
+                <td>张江高科、珂玛科技、伟创电气、波长光电、润建股份等。</td>
+                <td>原持仓基本保留，新增/重仓低吸胜宏科技。</td>
+                <td>锁仓为主，低吸胜宏科技对冲回撤。</td>
+                <td>这不是追热点式换仓，而是用 AI 硬件容量票做组合修复。风格更像持仓管理。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel half" style="overflow:auto;">
+          <h3>千万组前十：方向统计</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>变化类型</th>
+                <th>可识别股票</th>
+                <th>说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="badge">继续持有</span></td>
+                <td>凯格精机、日联科技、泰晶科技、精测电子、罗博特科、上纬新材、阳光电源、澜起科技、江海股份、菲利华、博杰股份、金富科技、德龙激光、昆仑万维、圣邦股份等。</td>
+                <td>千万组更偏“趋势仓位滚动”，不是每天全部换手。留仓票多集中在高端制造、半导体设备、AI硬件和电源趋势。</td>
+              </tr>
+              <tr>
+                <td><span class="badge warn">新增/切入</span></td>
+                <td>恒铭达、兆易创新、万通发展、中石科技、卡倍亿、芯原股份、利通电子、腾龙股份、赛腾股份、华大九天、生益电子、中芯国际、盛合晶微、新易盛等。</td>
+                <td>新增方向仍围绕芯片、先进封装、AI硬件、电子制造和趋势容量。很少看到资金离开科技链去做纯防守。</td>
+              </tr>
+              <tr>
+                <td><span class="badge loss">减仓/退出</span></td>
+                <td>精测电子大幅减仓、上纬新材冲高减仓、燕东微清仓；部分账户从空仓转为立讯精密、晶方科技、天承科技、甬矽电子等。</td>
+                <td>减仓主要发生在冲高兑现或低开回调后，退出后多半仍切回科技链，而不是撤到现金。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel half" style="overflow:auto;">
+          <h3>百万组前十：方向统计</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>变化类型</th>
+                <th>可识别股票</th>
+                <th>说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="badge">继续持有</span></td>
+                <td>联瑞新材、张江高科、珂玛科技、伟创电气、波长光电、润建股份、罗博特科、富创精密、中芯国际、慧辰股份、利和兴、利通电子、盛合晶微、胜宏科技、信维通信、天银机电、弘信电子、扬杰科技等。</td>
+                <td>百万组留仓比想象中多，说明前排并非纯日内打板，很多人是在强主线里做隔夜和滚动。</td>
+              </tr>
+              <tr>
+                <td><span class="badge warn">新增/切入</span></td>
+                <td>中船特气、莲花控股、民爆光电、长电科技、中际旭创、金利华电、仕佳光子、旗天科技、生益电子、盛美上海等。</td>
+                <td>新增里半导体材料、封测、光通信、PCB 占比很高，百万组的进攻方向比千万组更偏弹性和短线效率。</td>
+              </tr>
+              <tr>
+                <td><span class="badge loss">兑现/退出</span></td>
+                <td>博敏电子、雷赛智能、兴福电子、合百集团、海尔生物、泰晶科技、腾景科技、可川科技、芯原股份、美新科技、长海股份、豪恩汽电、拓荆科技等。</td>
+                <td>退出不等于看空主线，很多是从已涨品种兑现，转去同链条更强或当天更有弹性的票。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="panel full callout">
+          <h3>持仓变化给我的额外判断</h3>
+          <p>千万组更像“已有利润垫的趋势账户”：核心票留仓多、减仓有节奏、新增多是小仓试错或同链条切换。百万组更像“主动进攻账户”：兑现更快，主题切换更激进，从 PCB、机器人、个别题材股切向半导体材料、封测、AI硬件和光通信。两组共同点是没有离开科技链，区别是千万组更重视连续性，百万组更重视弹性和效率。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <h2>我的思考</h2>
+          <p class="section-note">这部分是我的解读，不是原文结论，也不是投资建议。</p>
+        </div>
+      </div>
+      <div class="thinking">
+        <div class="panel thought">
+          <h3>最值得看的不是“冠军买了什么”，而是“冠军在什么情况下还愿意重仓”。</h3>
+          <p>很多前排选手不是因为看见一个概念就买，而是在高成交、高辨识度、已有利润垫、可做 T 的票里反复滚动。普通人只抄最后一个买点，很容易抄到他们的卖点或减仓点。</p>
+        </div>
+        <div class="panel thought">
+          <h3>这天是强主线行情，但不是好做行情。</h3>
+          <p>文章开头的市场状态很关键：近四千家飘绿，指数却拉红。也就是说，指数没有反映账户真实难度。全体选手当日人均 -1.21%，说明“买对方向”仍可能输给分时节奏、仓位和融资杠杆。</p>
+        </div>
+        <div class="panel thought">
+          <h3>半导体链条已经从点状炒作变成链条炒作。</h3>
+          <p>热榜里同时出现封测、EDA、材料、设备、晶圆、先进封装和 PCB。这种扩散说明资金共识强，但也意味着每个细分都会被比较：谁是龙头、谁是补涨、谁只是蹭题材。</p>
+        </div>
+        <div class="panel thought">
+          <h3>拥挤度要比题材名更重要。</h3>
+          <p>华天科技持仓人数从 10 到 61，是情绪强，但也是拥挤。达实智能从 71 到 30，是退潮。信维通信仍 33 人持仓但当天跌 7%，说明人气票并不自动等于赚钱票。</p>
+        </div>
+        <div class="panel thought">
+          <h3>高手的共同点不是“永远满仓”，而是“亏错时切得很快”。</h3>
+          <p>周涨涨大王止损雷赛智能和兴福电子，超级题材割合百后马上换兆易，鑫仔割金利华电后切盛合晶微。这个市场奖励方向，也惩罚犹豫。</p>
+        </div>
+        <div class="panel thought">
+          <h3>我会把这篇当成观察表，而不是作业表。</h3>
+          <p>它最有价值的是告诉你资金正在看什么：先进封装、封测、EDA、PCB、光模块、电力、机器人、北交次新。至于买不买，要重新看自己的时间周期、仓位承受和是否已经错过先手。</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <h2>可以直接落地的观察框架</h2>
+          <p class="section-note">以后看类似实盘榜，可以按这几项拆。</p>
+        </div>
+      </div>
+      <div class="split-note">
+        <div class="panel">
+          <h3>看多信号</h3>
+          <ul class="moves">
+            <li>同一主线里出现多层标的：龙头、容量、补涨、20cm、北交弹性。</li>
+            <li>前排选手不是只买一只，而是在同一产业链内轮动。</li>
+            <li>趋势票回调时仍有人低吸，说明资金没有完全撤退。</li>
+            <li>成交额足够大，允许大资金和比赛选手进出。</li>
+          </ul>
+        </div>
+        <div class="panel risk">
+          <h3>风险信号</h3>
+          <ul class="moves">
+            <li>持仓人数单日暴增，容易变成次日一致性卖压。</li>
+            <li>指数红但账户普亏，说明市场真实宽度差。</li>
+            <li>冲高回落、炸板、低开大面同时出现，说明分歧已经很重。</li>
+            <li>排名靠前者大量使用满仓和融资，收益榜会放大幸存者偏差。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <div>
+          <h2>原文截图依据</h2>
+          <p class="section-note">放关键截图，便于回看数据来源。</p>
+        </div>
+      </div>
+      <div class="image-row">
+        <figure>
+          <img src="wan-0526-assets/market-mood.jpg" alt="市场情绪截图">
+          <figcaption>市场描述：指数拉红但个股分化，人均仓位回落。</figcaption>
+        </figure>
+        <figure>
+          <img src="wan-0526-assets/market-metrics.jpg" alt="市场指标截图">
+          <figcaption>短线盈亏效应：全体选手当日人均 -1.21%。</figcaption>
+        </figure>
+        <figure>
+          <img src="wan-0526-assets/hotlist.jpg" alt="短线人气金榜截图">
+          <figcaption>短线人气金榜：华天、长电、信维、京能居前。</figcaption>
+        </figure>
+        <figure>
+          <img src="wan-0526-assets/rank-overview.jpg" alt="排名总览截图">
+          <figcaption>各组排名总览：可见收益分化和缺席率。</figcaption>
+        </figure>
+        <figure>
+          <img src="wan-0526-assets/top-million-ops.jpg" alt="千万组选手操作截图">
+          <figcaption>千万组前三操作：趋势锁仓与快速换仓并存。</figcaption>
+        </figure>
+        <figure>
+          <img src="wan-0526-assets/top-100w-ops.jpg" alt="百万组选手操作截图">
+          <figcaption>百万组前三操作：PCB、半导体材料、AI硬件。</figcaption>
+        </figure>
+        <figure>
+          <img src="wan-0526-assets/top-10w-ops.jpg" alt="十万组选手操作截图">
+          <figcaption>十万组前三操作：盛合晶微、沃特、肯特、鸿仕达。</figcaption>
+        </figure>
+        <figure>
+          <img src="wan-0526-assets/top-newbie-ops.jpg" alt="菜鸟组选手操作截图">
+          <figcaption>菜鸟组前三操作：小账户集中梭哈更明显。</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="footer">
+      数据来源：微信公众号“顽主杯实盘大赛”文章《韬-逃-讨-套（多么痛的领悟）》及其图片内容。本文为阅读整理和个人分析，不构成任何投资建议。股票市场有风险，交易需独立判断。
+    </div>
+  </main>
+</body>
+</html>
